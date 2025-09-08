@@ -1,0 +1,49 @@
+POST http://localhost:3000/register/
+Content-Type:application/json
+
+{
+  "username": "adam_richard",
+  "password": "richard_567",
+  "name": "Adam Richard",
+  "gender": "male"
+}
+
+POST http://localhost:3000/login/
+Content-Type:application/json
+
+{
+  "username":"JoeBiden",
+  "password":"biden@123"
+}
+
+GET http://localhost:3000/user/tweets/feed/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA1NDIzMjd9.xsJ2873nFWdbFr6d1EjjZxOlji0DC7BG4zmOr4mo6IY
+
+GET http://localhost:3000/user/following/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA1NDMyNDF9.CBXH1K3xXN4_TSWHpTMCdaYYYnKmUZjXedfPZugYT6o
+
+GET http://localhost:3000/user/followers/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA1NDM2OTB9.ihgI_xKGd38B8OU3fthx9GQZMemBiKapt5ypgJe79Qk
+
+GET http://localhost:3000/tweets/1/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA2MTk4ODR9.GD3X3vDwUy2vZKuJmzQ3-MevSn_CnheU4Ea2PXDBNZ0
+
+GET http://localhost:3000/tweets/1/likes/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA2MjA3NTZ9.q0nb5otwaj27ERU3IpUV_ACxxYaPopUTEMTjcVc_FkI
+
+GET http://localhost:3000/tweets/1/replies/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA2MjEwODB9.7gO4vRQTa5MkZsq4hMcaErd2xp0Nb5g_tYPyVCh9R1k
+
+GET http://localhost:3000/user/tweets/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA2MjE1MDd9.b4boXqpWfT3JyJu58tu03KlqGDR4kL3eErq86LA0u_I
+
+POST http://localhost:3000/user/tweets/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA2MjIxOTd9.PWswvoIUdVksN-k-Ba75dGoMsqxdbpj3ogm41ZnSmJA
+Content-Type:application/json
+
+{
+   "tweet": "The Mornings..."
+}
+
+DELETE http://localhost:3000/tweets/1/
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvZUJpZGVuIiwidXNlcklkIjoyLCJpYXQiOjE3MjA2MjI5MDF9.W_3G4tImZ48tKk7nuy5oirK555lDpM3BAUXO3MSM6EA
